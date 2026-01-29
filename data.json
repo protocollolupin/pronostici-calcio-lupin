@@ -1,0 +1,276 @@
+{
+  "updated": "2025-12-15 00:40",
+  "telegram": "https://t.me/Lupinlivesegnali",
+  "protocollo": [
+    {
+      "title": "Protocollo del Diavolo • Giocata 1 (quota ~2)",
+      "events": [
+        {
+          "match": "Manchester United - Bournemouth",
+          "market": "Over 1.5"
+        },
+        {
+          "match": "Sakaryaspor - Hatayspor",
+          "market": "Over 0.5 HT"
+        }
+      ]
+    },
+    {
+      "title": "Protocollo del Diavolo • Giocata 2 (quota ~2)",
+      "events": [
+        {
+          "match": "Beitar Jerusalem - Bnei Sakhnin",
+          "market": "Multigol Totale 1-3"
+        },
+        {
+          "match": "Castellón - Mirandés",
+          "market": "Over 1.5"
+        }
+      ]
+    },
+    {
+      "title": "Protocollo del Diavolo • Giocata 3 (quota ~2)",
+      "events": [
+        {
+          "match": "Manchester United - Bournemouth",
+          "market": "Multigol Totale 2-4"
+        },
+        {
+          "match": "Sakaryaspor - Hatayspor",
+          "market": "Over 1.5"
+        }
+      ]
+    }
+  ],
+  "lists": {
+    "ht_solide": [
+      {
+        "time": "21:00",
+        "league": "Premier League • Inghilterra",
+        "match": "Manchester United - Bournemouth",
+        "pick": "Over 0.5 HT",
+        "odd": "1.28"
+      },
+      {
+        "time": "19:30",
+        "league": "Ligat Ha'al • Israele",
+        "match": "Beitar Jerusalem - Bnei Sakhnin",
+        "pick": "Over 0.5 HT",
+        "odd": "1.28"
+      },
+      {
+        "time": "18:00",
+        "league": "1. Lig • Turchia",
+        "match": "Sakaryaspor - Hatayspor",
+        "pick": "Over 0.5 HT",
+        "odd": "1.22"
+      }
+    ],
+    "ht_escluse": [
+      {
+        "time": "21:45",
+        "league": "Primeira Liga • Portogallo",
+        "match": "Porto - Estrela",
+        "reason": "Favorita troppo schiacciata → rischio 0-0 HT"
+      },
+      {
+        "time": "19:30",
+        "league": "Super Liga • Serbia",
+        "match": "TSC Backa Topola - FK Crvena Zvezda",
+        "reason": "Favorita troppo schiacciata → rischio 0-0 HT"
+      },
+      {
+        "time": "19:00",
+        "league": "Ligat Ha'al • Israele",
+        "match": "Maccabi Tel Aviv - Hapoel Petah Tikva",
+        "reason": "Favorita troppo schiacciata → rischio 0-0 HT"
+      },
+      {
+        "time": "18:00",
+        "league": "Süper Lig • Turchia",
+        "match": "Fenerbahce - Konyaspor",
+        "reason": "Favorita troppo schiacciata → rischio 0-0 HT"
+      }
+    ],
+    "over15": [
+      {
+        "time": "21:00",
+        "league": "Premier League • Inghilterra",
+        "match": "Manchester United - Bournemouth",
+        "pick": "Over 1.5",
+        "odd": "1.17"
+      },
+      {
+        "time": "20:30",
+        "league": "Segunda División • Spagna",
+        "match": "Castellón - Mirandés",
+        "pick": "Over 1.5",
+        "odd": "1.20"
+      },
+      {
+        "time": "20:30",
+        "league": "Serie C - Girone C • Italia",
+        "match": "Crotone - Casarano",
+        "pick": "Over 1.5",
+        "odd": "1.30"
+      },
+      {
+        "time": "18:00",
+        "league": "1. Division • Cipro",
+        "match": "AEK Larnaca - Omonia Nicosia",
+        "pick": "Over 1.5",
+        "odd": "1.28"
+      }
+    ],
+    "over35": [
+      {
+        "time": "21:00",
+        "league": "Premier League • Inghilterra",
+        "match": "Manchester United - Bournemouth",
+        "pick": "Over 3.5",
+        "odd": "2.38"
+      },
+      {
+        "time": "19:00",
+        "league": "Ligat Ha'al • Israele",
+        "match": "Maccabi Tel Aviv - Hapoel Petah Tikva",
+        "pick": "Over 3.5",
+        "odd": "2.20"
+      },
+      {
+        "time": "18:00",
+        "league": "Süper Lig • Turchia",
+        "match": "Fenerbahce - Konyaspor",
+        "pick": "Over 3.5",
+        "odd": "2.20"
+      },
+      {
+        "time": "18:00",
+        "league": "1. Lig • Turchia",
+        "match": "Sakaryaspor - Hatayspor",
+        "pick": "Over 3.5",
+        "odd": "2.10"
+      }
+    ]
+  },
+  "mixed_slips": [
+    {
+      "target": "~2",
+      "title": "Schedina Mista Quota ~2",
+      "events": [
+        {
+          "match": "Manchester United - Bournemouth",
+          "market": "Over 1.5"
+        },
+        {
+          "match": "Sakaryaspor - Hatayspor",
+          "market": "Over 0.5 HT"
+        }
+      ]
+    },
+    {
+      "target": "~5",
+      "title": "Schedina Mista Quota ~5",
+      "events": [
+        {
+          "match": "Manchester United - Bournemouth",
+          "market": "Over 3.5"
+        },
+        {
+          "match": "Beitar Jerusalem - Bnei Sakhnin",
+          "market": "Multigol Totale 1-3"
+        },
+        {
+          "match": "Castellón - Mirandés",
+          "market": "Over 1.5"
+        }
+      ]
+    },
+    {
+      "target": "~10",
+      "title": "Schedina Mista Quota ~10",
+      "events": [
+        {
+          "match": "Manchester United - Bournemouth",
+          "market": "Over 3.5"
+        },
+        {
+          "match": "Fenerbahce - Konyaspor",
+          "market": "Over 3.5"
+        },
+        {
+          "match": "Sakaryaspor - Hatayspor",
+          "market": "Over 1.5"
+        },
+        {
+          "match": "AEK Larnaca - Omonia Nicosia",
+          "market": "Over 1.5"
+        }
+      ]
+    },
+    {
+      "target": "~20",
+      "title": "Schedina Mista Quota ~20",
+      "events": [
+        {
+          "match": "Manchester United - Bournemouth",
+          "market": "Over 3.5"
+        },
+        {
+          "match": "Fenerbahce - Konyaspor",
+          "market": "Over 3.5"
+        },
+        {
+          "match": "Sakaryaspor - Hatayspor",
+          "market": "Over 3.5"
+        },
+        {
+          "match": "Crotone - Casarano",
+          "market": "Over 1.5"
+        }
+      ]
+    }
+  ],
+  "multigol": {
+    "casa_ospite": [
+      {
+        "match": "Manchester United - Bournemouth",
+        "pick": "Casa 1-3"
+      },
+      {
+        "match": "Sakaryaspor - Hatayspor",
+        "pick": "Totale 1-3"
+      }
+    ],
+    "primo_tempo": [
+      {
+        "match": "Beitar Jerusalem - Bnei Sakhnin",
+        "pick": "0-2 HT"
+      },
+      {
+        "match": "Sakaryaspor - Hatayspor",
+        "pick": "1-2 HT"
+      }
+    ],
+    "secondo_tempo": [
+      {
+        "match": "Manchester United - Bournemouth",
+        "pick": "1-3 2T"
+      },
+      {
+        "match": "Fenerbahce - Konyaspor",
+        "pick": "1-3 2T"
+      }
+    ],
+    "totale": [
+      {
+        "match": "Manchester United - Bournemouth",
+        "pick": "2-4"
+      },
+      {
+        "match": "Fenerbahce - Konyaspor",
+        "pick": "2-4"
+      }
+    ]
+  }
+}
